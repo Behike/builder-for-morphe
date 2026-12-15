@@ -236,14 +236,11 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/tiktok-pte-ltd/tik-tok-includin
 "github:icysymmetra/tiktok-patches-for-morphe" = []
 
 # Leboncoin is no longer updated on APKMirror (last upload: 100.11.1, 2024), so the stock XAPK
-# is fetched from a release of this repo. Create a published release with tag `stock-apks`
-# and title `fr.leboncoin`, then upload the XAPK renamed to `fr.leboncoin-<version>.apkm`
-# (e.g. `fr.leboncoin-100.125.0.apkm`), matching a version supported by the patches.
+# is downloaded from APKPure instead.
 [Leboncoin]
 enabled = true
 brand = "yann-soliman"
-github-dlurl = "https://github.com/Behike/builder-for-morphe/releases/tag/stock-apks"
-apkmirror-dlurl = "https://www.apkmirror.com/apk/lbc-france/leboncoin-petites-annonces/"
+apkpure-dlurl = "https://apkpure.com/leboncoin-petites-annonces/fr.leboncoin"
 changelog-keywords = ["Leboncoin"]
 
 [Leboncoin.patches]
