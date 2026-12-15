@@ -234,3 +234,17 @@ apkmirror-dlurl = "https://www.apkmirror.com/apk/tiktok-pte-ltd/tik-tok-includin
 
 [TikTok.patches]
 "github:icysymmetra/tiktok-patches-for-morphe" = []
+
+# Leboncoin is no longer updated on APKMirror (last upload: 100.11.1, 2024), so the stock XAPK
+# is downloaded from APKPure instead.
+[Leboncoin]
+enabled = true
+brand = "yann-soliman"
+apkpure-dlurl = "https://apkpure.com/leboncoin-petites-annonces/fr.leboncoin"
+changelog-keywords = ["Leboncoin"]
+
+[Leboncoin.patches]
+# Applies all default Leboncoin patches: "Leboncoin : supprimer les publicités",
+# "Leboncoin : limiter le suivi" and "Leboncoin : conserver les filtres de recherche".
+# To keep only ad removal, use { exclude = ["Leboncoin : limiter le suivi", "Leboncoin : conserver les filtres de recherche"] }
+"github:yann-soliman/morphe-patches" = []
