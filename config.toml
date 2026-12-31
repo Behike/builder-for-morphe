@@ -246,3 +246,15 @@ changelog-keywords = ["Leboncoin"]
 [Leboncoin.patches]
 # "Leboncoin : conserver les filtres de recherche" is excluded: it broke search on device (2026-12).
 "github:yann-soliman/morphe-patches" = { exclude = ["Leboncoin : conserver les filtres de recherche"] }
+
+# Twitch for Android TV (32-bit only), installed on the Xgimi projector. Not the phone app: see [Twitch] above.
+[Twitch-TV]
+enabled = true
+brand = "ajstrick81"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/twitch-interactive-inc/twitch-android-tv"
+arch = "armeabi-v7a"
+dpi = "320dpi"
+changelog-keywords = ["Twitch"]
+
+[Twitch-TV.patches]
+"github:ajstrick81/morphe-androidtv-patches" = []

@@ -17,6 +17,7 @@ on:
           - paresh
           - de-vanced
           - tiktok
+          - ajstrick81
   workflow_call:
     inputs:
       patch_source:
